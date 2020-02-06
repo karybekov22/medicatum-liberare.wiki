@@ -1,0 +1,1 @@
+A target audience is the intended audience of the service provided by this app. In marketing and advertising, it is a particular group of consumers within the predetermined target market, identified as the targets or recipients for a particular advertisement or message.
