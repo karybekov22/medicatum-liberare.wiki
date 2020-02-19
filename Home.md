@@ -12,7 +12,7 @@ A step-by-step guide to running this application on mobile phones with Android O
 Detailed technical documentation on this project and description of the whole system.
 
 - Design Metrics:
-  - Activation Rate([GitHub](https://github.com/karybekov22/medicatum-liberare/wiki/Activation-Rate))
+  - Activation Rate((https://github.com/karybekov22/medicatum-liberare/wiki/Activation-Rate))
   - Goal Completion 
   - Drop-off Rate
   - User Satisfaction 
