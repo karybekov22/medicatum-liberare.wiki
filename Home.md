@@ -10,3 +10,10 @@ A step-by-step guide to running this application on mobile phones with Android O
 
 # Technical Documentation
 Detailed technical documentation on this project and description of the whole system.
+
+- Design Metrics:
+  - Activation Rate
+  - Goal Completion 
+  - Drop-off Rate
+  - User Satisfaction 
+  - Daily/Monthly Active Users
