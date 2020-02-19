@@ -11,6 +11,19 @@ A step-by-step guide to running this application on mobile phones with Android O
 # Technical Documentation
 Detailed technical documentation on this project and description of the whole system.
 
+- Planning & Strategy
+  - Strategies to gain users([wiki](https://github.com/karybekov22/medicatum-liberare/wiki/Financial-planning-&-cash-management))
+
+- Finance & Accounting
+
+- Legal
+
+- Marketing & Sales
+
+- Customer Service
+
+- Human Resources
+
 - Design Metrics:
   - Activation Rate([wiki](https://github.com/karybekov22/medicatum-liberare/wiki/Activation-Rate))
   - Goal Completion([wiki](https://github.com/karybekov22/medicatum-liberare/wiki/Goal-Completion))
