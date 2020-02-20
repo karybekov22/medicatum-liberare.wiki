@@ -12,7 +12,7 @@ A step-by-step guide to running this application on mobile phones with Android O
 Detailed technical documentation on this project and description of the whole system.
 
 - Planning & Strategy
-  - [Strategies to gain users](https://github.com/karybekov22/medicatum-liberare.wiki.git)
+  - [Strategies to gain users](https://github.com/karybekov22/medicatum-liberare/wiki/Financial-planning-&-cash-management)
 
 - Finance & Accounting
 
