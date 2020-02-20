@@ -12,7 +12,7 @@ A step-by-step guide to running this application on mobile phones with Android O
 Detailed technical documentation on this project and description of the whole system.
 
 - Planning & Strategy
-  - Strategies to gain users([wiki](https://github.com/karybekov22/medicatum-liberare/wiki/Financial-planning-&-cash-management))
+  - [Strategies to gain users](https://github.com/karybekov22/medicatum-liberare/wiki/Financial-planning-&-cash-management)
 
 - Finance & Accounting
 
@@ -25,8 +25,8 @@ Detailed technical documentation on this project and description of the whole sy
 - Human Resources
 
 - Design Metrics:
-  - Activation Rate([wiki](https://github.com/karybekov22/medicatum-liberare/wiki/Activation-Rate))
-  - Goal Completion([wiki](https://github.com/karybekov22/medicatum-liberare/wiki/Goal-Completion))
-  - Drop-off Rate([wiki](https://github.com/karybekov22/medicatum-liberare/wiki/Drop-off-Rate)) 
-  - User Satisfaction([wiki](https://github.com/karybekov22/medicatum-liberare/wiki/User-Satisfaction))
-  - Daily/Monthly Active Users([wiki](https://github.com/karybekov22/medicatum-liberare/wiki/Daily/Monthly-Active-Users))
+  - [Activation Rate](https://github.com/karybekov22/medicatum-liberare/wiki/Activation-Rate)
+  - [Goal Completion](https://github.com/karybekov22/medicatum-liberare/wiki/Goal-Completion)
+  - [Drop-off Rate](https://github.com/karybekov22/medicatum-liberare/wiki/Drop-off-Rate)
+  - [User Satisfaction](https://github.com/karybekov22/medicatum-liberare/wiki/User-Satisfaction)
+  - [Daily/Monthly Active Users](https://github.com/karybekov22/medicatum-liberare/wiki/Daily/Monthly-Active-Users)
