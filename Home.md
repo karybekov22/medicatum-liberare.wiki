@@ -13,7 +13,7 @@ Detailed technical documentation on this project and description of the whole sy
 
 - Planning & Strategy
   - [Strategies to gain users](https://github.com/karybekov22/medicatum-liberare/wiki/Financial-planning-&-cash-management)
-  - [As-is & To-be Business Process]()
+  - [As-is & To-be Business Process](https://github.com/karybekov22/medicatum-liberare/wiki/As-is-&-To-be-Business-Process)
 
 - Finance & Accounting
 
