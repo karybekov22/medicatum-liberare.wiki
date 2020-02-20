@@ -18,6 +18,7 @@ Detailed technical documentation on this project and description of the whole sy
   - [Target Audience](https://github.com/karybekov22/medicatum-liberare/wiki/Target-Audience) 
 
 - Finance & Accounting
+  - [Invoice](https://github.com/karybekov22/medicatum-liberare/wiki/Invoice)
 
 - Legal
 
