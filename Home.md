@@ -17,11 +17,10 @@ Detailed technical documentation on this project and description of the whole sy
   - [Target Audience](https://github.com/karybekov22/medicatum-liberare/wiki/Target-Audience) 
 
 - Finance & Accounting
-
+  - [Invoice](https://github.com/karybekov22/medicatum-liberare/wiki/Invoice)
 - Legal
 
 - Marketing & Sales
-  - [Invoice](https://github.com/karybekov22/medicatum-liberare/wiki/Invoice)
   - [Strategies to gain users](https://github.com/karybekov22/medicatum-liberare/wiki/Financial-planning-&-cash-management)
 
 - Customer Service
