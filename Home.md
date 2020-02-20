@@ -12,17 +12,17 @@ A step-by-step guide to running this application on mobile phones with Android O
 Detailed technical documentation on this project and description of the whole system.
 
 - Planning & Strategy
-  - [Strategies to gain users](https://github.com/karybekov22/medicatum-liberare/wiki/Financial-planning-&-cash-management)
   - [Business Process Modeling and Notation(BPMN)](https://github.com/karybekov22/medicatum-liberare/wiki/Business-Process-Model-and-Notation(BPMN))
   - [As-is & To-be Business Process](https://github.com/karybekov22/medicatum-liberare/wiki/As-is-&-To-be-Business-Process)
   - [Target Audience](https://github.com/karybekov22/medicatum-liberare/wiki/Target-Audience) 
 
 - Finance & Accounting
-  - [Invoice](https://github.com/karybekov22/medicatum-liberare/wiki/Invoice)
 
 - Legal
 
 - Marketing & Sales
+  - [Invoice](https://github.com/karybekov22/medicatum-liberare/wiki/Invoice)
+  - [Strategies to gain users](https://github.com/karybekov22/medicatum-liberare/wiki/Financial-planning-&-cash-management)
 
 - Customer Service
 
