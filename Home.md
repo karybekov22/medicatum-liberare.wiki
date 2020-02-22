@@ -28,7 +28,8 @@ Detailed technical documentation on this project and description of the whole sy
 - Human Resources
   - [Ringelmann Effect](https://github.com/karybekov22/medicatum-liberare/wiki/Ringelmann-Effect)
 
-- Continuous Integration and Continuous Development(CI/CD)
+- Continuous Integration and Continuous Development
+  - [CI/CD](https://github.com/karybekov22/medicatum-liberare/wiki/CI/CD)
 
 - Design Metrics:
   - [Activation Rate](https://github.com/karybekov22/medicatum-liberare/wiki/Activation-Rate)
