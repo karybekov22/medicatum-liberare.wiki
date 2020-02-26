@@ -22,6 +22,7 @@ Detailed technical documentation on this project and description of the whole sy
 
 - Marketing & Sales
   - [Strategies to gain users](https://github.com/karybekov22/medicatum-liberare/wiki/Financial-planning-&-cash-management)
+  - [Brand Awareness](https://github.com/karybekov22/medicatum-liberare/wiki/Brand-Awareness)
 
 - Customer Service
 
