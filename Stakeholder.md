@@ -1,4 +1,4 @@
-# StakeHolder
+# Stakeholder
 
 What Is a Stakeholder?
 
